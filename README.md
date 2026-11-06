@@ -42,7 +42,7 @@ Hoje desenvolvo e mantenho **sistemas em produção usados por clientes reais**,
   </tr>
   <tr>
     <td>🚢 <b>Deploy</b></td>
-    <td>Vercel, Railway e VPS própria</td>
+    <td>VPS própria</td>
   </tr>
   <tr>
     <td>🤝 <b>Disponível para</b></td>
