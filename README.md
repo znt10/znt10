@@ -107,14 +107,10 @@ Hoje desenvolvo e mantenho **sistemas em produção usados por clientes reais**,
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="40" height="40" alt="MongoDB"/>
   <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40" alt="Git"/>
-</p>
-
----
-
-### 📊 Linguagens mais usadas
-
-<p align="center">
-  <img src="https://github-readme-stats-lac-eight.vercel.app/api/top-langs/?username=znt10&layout=compact&theme=tokyonight&locale=pt-br&hide_border=true" alt="Linguagens mais usadas" height="170" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" width="40" height="40" alt="GitHub Actions"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/traefikproxy/traefikproxy-original.svg" width="40" height="40" alt="Traefik"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytest/pytest-original.svg" width="40" height="40" alt="Pytest"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitest/vitest-original.svg" width="40" height="40" alt="Vitest"/>
 </p>
 
 ---
