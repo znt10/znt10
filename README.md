@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/mascote.svg" width="300" alt="Mascote dragão-tubarão original em pixel art, piscando e balançando" />
+  <img src="https://tenor.com/bkBkaXemp1m.gif” width="300" alt="Mascote dragão-tubarão original em pixel art, piscando e balançando" />
 </p>
 
 <p align="center">
