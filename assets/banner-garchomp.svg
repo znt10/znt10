@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Uma barbatana vermelha atravessa dunas de areia em alta velocidade">
+  <title>Modo dragão-tubarão</title>
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12182B"/>
+      <stop offset="1" stop-color="#2A2F4A"/>
+    </linearGradient>
+    <clipPath id="cx"><rect width="900" height="220" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#cx)">
+    <rect width="900" height="220" fill="url(#ceu)"/>
+    <g fill="#F4EBDA">
+      <circle cx="80" cy="30" r="1.5"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
+      <circle cx="260" cy="55" r="1.2"><animate attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite"/></circle>
+      <circle cx="520" cy="25" r="1.6"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+      <circle cx="700" cy="60" r="1.2"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.7s" repeatCount="indefinite"/></circle>
+      <circle cx="840" cy="35" r="1.5"><animate attributeName="opacity" values="1;0.3;1" dur="3.3s" repeatCount="indefinite"/></circle>
+    </g>
+    <text x="450" y="52" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#F4EBDA" letter-spacing="2">MODO DRAGÃO-TUBARÃO</text>
+    <text x="450" y="80" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#F2B33D" letter-spacing="3">Pokémon favorito: GARCHOMP · Dragão / Terra</text>
+    <path d="M0 150 C150 120 260 165 410 135 S700 110 900 145 L900 220 L0 220Z" fill="#3A3150" opacity="0.7"/>
+    <path d="M0 175 C130 150 300 195 480 165 S800 150 900 175 L900 220 L0 220Z" fill="#C9963E"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="-200 0; 1100 0" dur="4s" repeatCount="indefinite"/>
+      <rect x="-150" y="165" width="120" height="4" rx="2" fill="#F2B33D" opacity="0.6"/>
+      <rect x="-120" y="178" width="90" height="3" rx="1.5" fill="#F2B33D" opacity="0.4"/>
+      <g fill="#E9D9BA">
+        <circle cx="-20" cy="168" r="5"><animate attributeName="opacity" values="1;0" dur="0.5s" repeatCount="indefinite"/></circle>
+        <circle cx="-42" cy="160" r="3.5"><animate attributeName="opacity" values="0.8;0" dur="0.4s" repeatCount="indefinite"/></circle>
+        <circle cx="-60" cy="172" r="6"><animate attributeName="opacity" values="0.6;0" dur="0.6s" repeatCount="indefinite"/></circle>
+      </g>
+      <path d="M0 176 C15 138 45 115 75 104 C70 132 75 156 95 176Z" fill="#E5533D"/>
+      <path d="M30 176 C40 152 55 136 70 128 C69 148 72 164 82 176Z" fill="#B5401F"/>
+    </g>
+    <path d="M0 195 C160 180 330 210 530 190 S800 185 900 200 L900 220 L0 220Z" fill="#E9D9BA"/>
+  </g>
+</svg>

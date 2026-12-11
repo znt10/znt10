@@ -2,6 +2,10 @@
 <h3 align="center">Desenvolvedor Full Stack · Python/Django + Next.js</h3>
 
 <p align="center">
+  <img src="./assets/banner-garchomp.svg" width="100%" alt="Animação: uma barbatana vermelha atravessa dunas de areia, tema dragão-tubarão (Garchomp)" />
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=znt10&label=Visualiza%C3%A7%C3%B5es%20do%20perfil&color=0e75b6&style=flat" alt="profile views" />
   <a href="https://www.linkedin.com/in/jose-cicero-neto/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
