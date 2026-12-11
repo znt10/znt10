@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://tenor.com/bkBkaXemp1m.gif” width="300" alt="Mascote dragão-tubarão original em pixel art, piscando e balançando" />
+  <img src="https://media.tenor.com/DZvLHmSYJd4AAAAm/pok%C3%A9mon-garchomp-pok%C3%A9mon.webp” width="300" alt="Mascote dragão-tubarão original em pixel art, piscando e balançando" />
 </p>
 
 <p align="center">
