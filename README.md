@@ -1,8 +1,22 @@
-<h1 align="center">Olá 👋, eu sou José Cícero da Silva Neto</h1>
-<h3 align="center">Desenvolvedor Full Stack · Python/Django + Next.js</h3>
+<p align="center">
+  <img src="./assets/onda-topo.svg" width="100%" alt="" />
+</p>
 
 <p align="center">
-  <img src="./assets/banner-garchomp.svg" width="100%" alt="Animação: uma barbatana vermelha atravessa dunas de areia, tema dragão-tubarão (Garchomp)" />
+  <code>prazer, eu sou</code><br/>
+  <samp>Olá! Eu sou <b>José Cícero da Silva Neto</b></samp>
+</p>
+
+<p align="center">
+  <img src="https://media.tenor.com/DZvLHmSYJd4AAAAm/pok%C3%A9mon-garchomp-pok%C3%A9mon.webp" width="300" alt="Mascote dragão-tubarão original em pixel art, piscando e balançando" />
+</p>
+
+<p align="center">
+  <img src="./assets/digitando.svg" alt="Sou Desenvolvedor Full Stack · Python/Django + Next.js" />
+</p>
+
+<p align="center">
+  <img src="./assets/onda-base.svg" width="100%" alt="" />
 </p>
 
 <p align="center">
@@ -23,7 +37,8 @@
 
 ---
 
-## 🚀 Sobre mim
+<details>
+<summary><b>🚀 Sobre mim — ver mais</b></summary>
 
 > 💬 *"Transformo ideias em produtos reais com código limpo e boas práticas."*
 
@@ -57,6 +72,8 @@ Hoje desenvolvo e mantenho **sistemas em produção usados por clientes reais**,
     <td>joseneto970807@gmail.com</td>
   </tr>
 </table>
+
+</details>
 
 ---
 

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 60" width="900" height="60" preserveAspectRatio="none" role="img" aria-label="Onda decorativa">
+<g transform="translate(900 60) rotate(180)">
+<path fill="#2A3F7A" opacity="0.6"><animate attributeName="d" dur="6s" repeatCount="indefinite" values="M0 0H900V34C700 52 520 18 300 36S80 30 0 40Z;M0 0H900V40C690 24 500 54 300 32S90 46 0 30Z;M0 0H900V34C700 52 520 18 300 36S80 30 0 40Z"/></path>
+<path d="M0 0H900V22C720 36 520 10 320 26S90 18 0 28Z" fill="#3B5BA9"/>
+</g>
+</svg>
