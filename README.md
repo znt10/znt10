@@ -79,11 +79,11 @@ Hoje desenvolvo e mantenho **sistemas em produção usados por clientes reais**,
 
 ### 🛠️ Projetos em destaque
 
-| Projeto | Descrição | Link |
-|---------|-----------|------|
-| **Marcai** | Agenda para barbearias, uma por subdomínio: o cliente marca sozinho e recebe confirmação no WhatsApp. Django + Celery + Postgres com RLS, Next.js 16 | [Ver repositório](https://github.com/znt10/Marcai) |
-| **FechaCaixa** | Fechamento de caixa de lojas: a loja lança o turno pelo celular, sem login, e a gerência confere e corrige no painel. Django + DRF, Next.js 16, NF-e | [Ver repositório](https://github.com/znt10/FechaCaixa) |
-| **Unistock** | Controle de estoque para várias lojas, com os dados de cada loja isolados e atualização em tempo real. Django | [Ver repositório](https://github.com/znt10/Unistock) |
+| Projeto | Descrição | Tecnologias | Link |
+|---------|-----------|-------------|------|
+| **Marcai** | Agenda para barbearias, uma por subdomínio: o cliente marca sozinho e recebe confirmação no WhatsApp. | ![Django](https://img.shields.io/badge/Django-0c4b33?logo=django&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-37814a?logo=celery&logoColor=white) ![Postgres](https://img.shields.io/badge/Postgres_RLS-336791?logo=postgresql&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js_16-000?logo=nextdotjs) | [Ver repositório](https://github.com/znt10/Marcai) |
+| **FechaCaixa** | Fechamento de caixa de lojas: a loja lança o turno pelo celular, sem login, e a gerência confere e corrige no painel. | ![Django](https://img.shields.io/badge/Django-0c4b33?logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/DRF-a30000) ![Next.js](https://img.shields.io/badge/Next.js_16-000?logo=nextdotjs) ![NF-e](https://img.shields.io/badge/NF--e-14624a) | [Ver repositório](https://github.com/znt10/FechaCaixa) |
+| **Unistock** | Controle de estoque para várias lojas, com os dados de cada loja isolados e atualização em tempo real. | ![Django](https://img.shields.io/badge/Django-0c4b33?logo=django&logoColor=white) | [Ver repositório](https://github.com/znt10/Unistock) |
 
 ---
 
